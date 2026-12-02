@@ -8,11 +8,11 @@ public class GameManager : MonoBehaviour
 
     public SpawnManager spawnManager;
 
-    public GameObject test;
+    public GameObject startUI;
 
-    public GameObject testWin;
+    public GameObject winUI;
 
-    public GameObject testLose;
+    public GameObject loseUI;
 
     public int spawnType;
 
@@ -49,8 +49,7 @@ public class GameManager : MonoBehaviour
             if (remainingShips == 0)
             {
                 EndGame();
-                test.SetActive(false);
-                testWin.SetActive(true);
+                winUI.SetActive(true);
             }
         }
     }
@@ -59,8 +58,7 @@ public class GameManager : MonoBehaviour
     {
         if (started) {
             EndGame();
-            test.SetActive(false);
-            testLose.SetActive(true);
+            loseUI.SetActive(true);
         }
     }
 
@@ -73,6 +71,7 @@ public class GameManager : MonoBehaviour
 
     public void StartGame()
     {
+        startUI.SetActive(false);
         started = true;
         remainingShips = numShips;
     }
