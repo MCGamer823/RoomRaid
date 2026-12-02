@@ -22,11 +22,13 @@ public class GameManager : MonoBehaviour
 
     private int remainingShips;
 
+    private int shipsToSpawn;
+
     void Update()
     {
         if (started)
         {
-            if (spawnTimer <= 0 && remainingShips > 0)
+            if (spawnTimer <= 0 && shipsToSpawn > 0)
             {
                 if (spawnType == 0)
                 {
@@ -42,6 +44,7 @@ public class GameManager : MonoBehaviour
                 }
 
                 spawnTimer = spawnDelay;
+                shipsToSpawn--;
             }
 
             spawnTimer -= Time.deltaTime;
@@ -52,6 +55,11 @@ public class GameManager : MonoBehaviour
                 winUI.SetActive(true);
             }
         }
+    }
+
+    public bool IsGameOver()
+    {
+        return !started;
     }
 
     public void LevelLost()
@@ -74,6 +82,7 @@ public class GameManager : MonoBehaviour
         startUI.SetActive(false);
         started = true;
         remainingShips = numShips;
+        shipsToSpawn = numShips;
     }
 
     private void EndGame()
@@ -81,5 +90,6 @@ public class GameManager : MonoBehaviour
         started = false;
         remainingShips = 0;
         spawnTimer = 0;
+        shipsToSpawn = 0;
     }
 }

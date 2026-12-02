@@ -1948,7 +1948,7 @@ MonoBehaviour:
   ship: {fileID: 657168690882266378, guid: 11674342943b04581b9af11cbcaba67c, type: 3}
   headCamera: {fileID: 436653639}
   gameManager: {fileID: 747989948}
-  loseTime: 30
+  loseTime: 20
 --- !u!114 &747989948
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1962,11 +1962,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
   numShips: 2
-  spawnDelay: 20
+  spawnDelay: 12
   spawnManager: {fileID: 747989947}
-  test: {fileID: 576924623}
-  testWin: {fileID: 1490940053}
-  testLose: {fileID: 1406451942}
+  startUI: {fileID: 576924623}
+  winUI: {fileID: 1490940053}
+  loseUI: {fileID: 1406451942}
   spawnType: 0
 --- !u!4 &747989949
 Transform:

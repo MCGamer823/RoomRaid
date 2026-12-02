@@ -10,6 +10,8 @@ public class ShipManager : MonoBehaviour
 
     public ParticleSystem popEffect;
 
+    public AudioSource ticking;
+
     private float loseTime;
 
     private float lifetime = 0;
@@ -23,8 +25,13 @@ public class ShipManager : MonoBehaviour
         if (!popped)
         {
             lifetime += Time.deltaTime;
+            if (loseTime - lifetime <= 5.0f && !gameManager.IsGameOver() && !ticking.isPlaying)
+            {
+                ticking.Play();
+            }
             if (lifetime >= loseTime)
             {
+                ticking.Stop();
                 gameManager.LevelLost();
             }
         }
