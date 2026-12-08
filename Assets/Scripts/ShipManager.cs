@@ -1,5 +1,6 @@
 
 using System;
+using Meta.XR.MRUtilityKit;
 using UnityEngine;
 
 public class ShipManager : MonoBehaviour
@@ -49,6 +50,18 @@ public class ShipManager : MonoBehaviour
 
     public void OnTriggerEnter(Collider other)
     {
+        if (popped)
+        {
+            return;
+        }
+
+        if (other.CompareTag("antilaser")
+            || other.GetComponent<DestructibleSegment>() != null
+            || other.GetComponentInParent<MRUKRoom>() != null)
+        {
+            return;
+        }
+
         popped = true;
         lifetime = 0;
         gameManager.ShipDestroyed();
