@@ -1928,7 +1928,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ae72a4a842b544a1fa53a29f8de6f268, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
-  ship: {fileID: 657168690882266378, guid: 11674342943b04581b9af11cbcaba67c, type: 3}
+  ship: {fileID: 657168690882266378, guid: 9c52616efaa07484d96f42591c21be0a, type: 3}
   headCamera: {fileID: 436653639}
   gameManager: {fileID: 747989948}
   loseTime: 25
@@ -2070,7 +2070,7 @@ MonoBehaviour:
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
-          m_StringArgument: Level3
+          m_StringArgument: Level4
           m_BoolArgument: 0
         m_CallState: 2
 --- !u!114 &752698377
@@ -3798,7 +3798,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: You Beat Level 2!
+  m_text: You Beat Level 3!
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

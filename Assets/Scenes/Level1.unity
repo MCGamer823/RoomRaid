@@ -1928,7 +1928,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ae72a4a842b544a1fa53a29f8de6f268, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
-  ship: {fileID: 657168690882266378, guid: 11674342943b04581b9af11cbcaba67c, type: 3}
+  ship: {fileID: 657168690882266378, guid: 9c52616efaa07484d96f42591c21be0a, type: 3}
   headCamera: {fileID: 436653639}
   gameManager: {fileID: 747989948}
   loseTime: 30

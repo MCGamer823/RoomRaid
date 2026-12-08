@@ -12,6 +12,10 @@ public class ShipManager : MonoBehaviour
 
     public AudioSource ticking;
 
+    public GameObject balloon;
+    
+    public GameObject shipVisuals;
+
     private float loseTime;
 
     private float lifetime = 0;
@@ -48,7 +52,8 @@ public class ShipManager : MonoBehaviour
         popped = true;
         lifetime = 0;
         gameManager.ShipDestroyed();
-        ship.GetComponent<MeshRenderer>().enabled = false;
+        Destroy(balloon);
+        shipVisuals.GetComponent<Rigidbody>().useGravity = true;
         ship.GetComponent<SphereCollider>().enabled = false;
         popSound.time = 0.25f;
         popSound.Play();
