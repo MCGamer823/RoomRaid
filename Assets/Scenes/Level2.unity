@@ -1931,7 +1931,13 @@ MonoBehaviour:
   ship: {fileID: 657168690882266378, guid: 9c52616efaa07484d96f42591c21be0a, type: 3}
   headCamera: {fileID: 436653639}
   gameManager: {fileID: 747989948}
-  loseTime: 30
+  loseTime: 20
+  inRoomChance: 0.4
+  inObjectChance: 0.3
+  behindWallChance: 0.3
+  minWallOffset: 0.4
+  maxWallOffset: 1
+  minWallEdgeMargin: 0.45
 --- !u!114 &747989948
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3061,10 +3067,18 @@ PrefabInstance:
       propertyPath: _centerEyeCamera
       value: 
       objectReference: {fileID: 436653639}
+    - target: {fileID: 1168042863143544391, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2336446269904782542, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: _centerEyeCamera
       value: 
       objectReference: {fileID: 436653639}
+    - target: {fileID: 3903482226883268838, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4148778239110795873, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: m_Name
       value: '[BuildingBlock] OVRComprehensiveInteractionRig'
@@ -3121,6 +3135,10 @@ PrefabInstance:
       propertyPath: _ovrCameraRig
       value: 
       objectReference: {fileID: 1917363840}
+    - target: {fileID: 8839895569409382208, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

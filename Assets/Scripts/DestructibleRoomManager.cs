@@ -17,6 +17,11 @@ public class DestructibleRoomManager : MonoBehaviour
     [Tooltip("0 breaks only the exact chunk hit. Increase (e.g. 0.25) to also shatter neighboring chunks.")]
     public float extraBreakRadius = 0f;
 
+    [Header("Depth Occlusion Masking")]
+    [Range(0f, 0.5f)]
+    [Tooltip("Controls how far forward the depth mask pushes to avoid flickering at broken wall/object edges (Meta default: 0.1).")]
+    public float maskBias = 0.3f;
+
     [Header("Break Feedback (Optional)")]
     public GameObject breakEffectPrefab;
     public AudioClip breakSound;
@@ -44,6 +49,24 @@ public class DestructibleRoomManager : MonoBehaviour
         if (destructibleSpawner != null && intactPassthroughMaterial != null)
         {
             destructibleSpawner.GlobalMeshMaterial = intactPassthroughMaterial;
+        }
+
+        ApplyMaskBias();
+    }
+
+    private void OnValidate()
+    {
+        if (Application.isPlaying)
+        {
+            ApplyMaskBias();
+        }
+    }
+
+    public void ApplyMaskBias()
+    {
+        if (environmentDepthManager != null)
+        {
+            environmentDepthManager.MaskBias = maskBias;
         }
     }
 
@@ -139,6 +162,8 @@ public class DestructibleRoomManager : MonoBehaviour
 
         if (environmentDepthManager != null)
         {
+            ApplyMaskBias();
+
             if (environmentDepthManager.MaskMeshFilters == null)
             {
                 environmentDepthManager.MaskMeshFilters = new List<MeshFilter>();

@@ -5,6 +5,8 @@
 #
 # This template is maintained from the gitattributes/gitattributes repository
 # and distributed under MIT License.
+#
+# CSCI 379 additions: *.glb and *.gltf (Sketchfab downloads) and *.webm (the VR template's video) go to Git LFS.
 
 # Define macros (only works in top-level gitattributes files)
 [attr]lfs               filter=lfs diff=lfs merge=lfs -text
@@ -85,6 +87,8 @@ Packages/packages-lock.json linguist-generated
 *.dxf                   lfs
 *.FBX                   lfs
 *.fbx                   lfs
+*.glb                   lfs
+*.gltf                  lfs
 *.jas                   lfs
 *.lws                   lfs
 *.lxo                   lfs
@@ -117,6 +121,7 @@ Packages/packages-lock.json linguist-generated
 *.mpeg                  lfs
 *.mpg                   lfs
 *.ogv                   lfs
+*.webm                  lfs
 *.wmv                   lfs
 
 # Images

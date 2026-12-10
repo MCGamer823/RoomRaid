@@ -16,6 +16,8 @@ public class GameManager : MonoBehaviour
 
     public int spawnType;
 
+    public bool hidePokeDots = true;
+
     private float spawnTimer = 0;
 
     private bool started = false;
@@ -23,6 +25,24 @@ public class GameManager : MonoBehaviour
     private int remainingShips;
 
     private int shipsToSpawn;
+
+    void Start()
+    {
+        if (hidePokeDots)
+        {
+            foreach (Transform t in FindObjectsByType<Transform>(FindObjectsInactive.Include, FindObjectsSortMode.None))
+            {
+                if (t.name == "PokeLocation")
+                {
+                    MeshRenderer mr = t.GetComponent<MeshRenderer>();
+                    if (mr != null)
+                    {
+                        mr.enabled = false;
+                    }
+                }
+            }
+        }
+    }
 
     void Update()
     {

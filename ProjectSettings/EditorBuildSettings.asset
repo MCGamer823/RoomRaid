@@ -9,9 +9,6 @@ EditorBuildSettings:
     path: Assets/Scenes/TestLevel.unity
     guid: baa23af803fd644be908a16018b8e510
   - enabled: 1
-    path: Assets/Scenes/Level8.unity
-    guid: aca92ddc1687040448c925042aa6cd93
-  - enabled: 1
     path: Assets/Scenes/Level1.unity
     guid: 2188b727403ea456ab7789c15df610a6
   - enabled: 1
@@ -31,7 +28,16 @@ EditorBuildSettings:
     guid: 0339b93744c2244a7a72b417539339b0
   - enabled: 1
     path: Assets/Scenes/Level7.unity
-    guid: 60cc7cbbc28394843b921574745f6d58
+    guid: 9ba7e6e22099f4aa88c0930170ce97ba
+  - enabled: 1
+    path: Assets/Scenes/Level8.unity
+    guid: aca92ddc1687040448c925042aa6cd93
+  - enabled: 1
+    path: Assets/Scenes/Level9.unity
+    guid: f022dcabba5f34f85a46592681bcd6e9
+  - enabled: 1
+    path: Assets/Scenes/Level10.unity
+    guid: f57ae8fb8dcd0428ab0e3d0840f1b6ea
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: e69d9107520f647c88acc837d280eb8a, type: 2}

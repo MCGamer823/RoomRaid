@@ -1931,7 +1931,13 @@ MonoBehaviour:
   ship: {fileID: 657168690882266378, guid: 9c52616efaa07484d96f42591c21be0a, type: 3}
   headCamera: {fileID: 436653639}
   gameManager: {fileID: 747989948}
-  loseTime: 15
+  loseTime: 10
+  inRoomChance: 0.4
+  inObjectChance: 0.3
+  behindWallChance: 0.3
+  minWallOffset: 0.4
+  maxWallOffset: 1
+  minWallEdgeMargin: 0.45
 --- !u!114 &747989948
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1944,8 +1950,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f26efe5ea05b64939b8c57a5baf00296, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  numShips: 20
-  spawnDelay: 10
+  numShips: 25
+  spawnDelay: 7
   spawnManager: {fileID: 747989947}
   startUI: {fileID: 2064862915}
   winUI: {fileID: 1898912285}
@@ -2553,7 +2559,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: '
 
-    You now have 15 seconds to pop each ship.'
+    There will now be 25 ships and they spawn every 7 seconds'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -2580,8 +2586,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 2
-  m_fontSizeBase: 2
+  m_fontSize: 1.7
+  m_fontSizeBase: 1.7
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -2619,7 +2625,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 2.7547083, y: 4.309272, z: 2.6957521, w: 0}
+  m_margin: {x: 2.7547083, y: 4.9039807, z: 2.6957521, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -3122,10 +3128,18 @@ PrefabInstance:
       propertyPath: _centerEyeCamera
       value: 
       objectReference: {fileID: 436653639}
+    - target: {fileID: 1168042863143544391, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2336446269904782542, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: _centerEyeCamera
       value: 
       objectReference: {fileID: 436653639}
+    - target: {fileID: 3903482226883268838, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4148778239110795873, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: m_Name
       value: '[BuildingBlock] OVRComprehensiveInteractionRig'
@@ -3182,6 +3196,10 @@ PrefabInstance:
       propertyPath: _ovrCameraRig
       value: 
       objectReference: {fileID: 1917363840}
+    - target: {fileID: 8839895569409382208, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
