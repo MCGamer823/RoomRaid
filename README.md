@@ -19,6 +19,10 @@ How to Install:
 4. Use application to sideload the APK to the Quest
 5. Go to Unknown Sources in the Quest library and launch RoomRaid
 
+Video Demonstration:
+-
+https://drive.google.com/file/d/1SSFGP-r5AXb-wFXvHHW5m5EIK3RdhaBj/view?usp=sharing
+
 Assets Used:
 - 
 - Teleport SFX: https://pixabay.com/sound-effects/film-special-effects-teleport-90137/
